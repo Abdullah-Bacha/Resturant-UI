@@ -1,4 +1,6 @@
 import AppRoutes from "./routes/AppRoutes";
+import AuthScreen from "./pages/AuthScreen";
+
 export default function App() {
   return (
     // <div className="bg-[#0A0C17] min-h-screen text-white">
@@ -24,7 +26,8 @@ export default function App() {
     //   </div>
     // </div>
   <>
-<AppRoutes />
-</>
+    <AppRoutes />
+    <AuthScreen />
+  </>
 );
 }

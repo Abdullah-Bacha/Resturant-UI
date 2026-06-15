@@ -7,7 +7,7 @@ const countries = [
   { code: "FI", name: "Finland" },
   { code: "EE", name: "Estonia" },
   { code: "DE", name: "Germany" },
-  { code: "PK", name: "Pakistan" },
+  { code: "", name: "Pakistan" },
 ];
 
 export default function CombinedNavbar() {
@@ -26,7 +26,7 @@ export default function CombinedNavbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const { isCheckoutStage, getTotalItems, getCartSubtotal, setIsCartOpen } = useCartStore();
+  const { isCheckoutStage, getTotalItems, getCartSubtotal, setIsCartOpen, setIsCheckoutStage } = useCartStore();
   const location = useLocation();
   const isRestaurantPage = location.pathname.startsWith("/restaurant");
 
@@ -114,10 +114,16 @@ export default function CombinedNavbar() {
               }
               return (
                 <>
-                  <button className="text-white hover:text-gray-300 cursor-pointer rounded-xl px-3 py-2">
+                  <button 
+                    onClick={() => setIsCheckoutStage(true)}
+                    className="text-white hover:text-gray-300 cursor-pointer rounded-xl px-3 py-2"
+                  >
                     Login
                   </button>
-                  <button className="bg-[#052834] text-white px-4 py-2 rounded-xl hover:bg-[#052834]/70 cursor-pointer">
+                  <button  
+                    onClick={() => setIsCheckoutStage(true)}
+                    className="bg-[#052834] text-white px-4 py-2 rounded-xl hover:bg-[#052834]/70 cursor-pointer"
+                  >
                     Sign up
                   </button>
                 </>
