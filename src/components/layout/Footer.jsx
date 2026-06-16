@@ -31,10 +31,10 @@ function Footer() {
   ];
 
   return (
-    <footer className="w-full bg-[#141414] mt-10 text-[#F9F9F9] px-6 md:px-12 py-12 font-sans selection:bg-[#00c2e8] selection:text-black">
+    <footer className="w-full bg-[#141414] mt-8 text-[#F9F9F9] px-6 md:px-12 py-12 font-sans selection:bg-[#00c2e8] selection:text-black">
       {/* Top Section */}
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 gap-8 pb-16 border-b border-white/10">
-        
+
         {/* Brand & App Downloads */}
         <div className="lg:col-span-2 flex flex-col gap-6 mt-10">
           <span className="text-4xl font-black tracking-tight select-none">Wolt</span>
@@ -43,7 +43,7 @@ function Footer() {
             <a href="#" className="block border border-white/20 rounded-md p-2 bg-black hover:bg-neutral-900 transition active:scale-98">
               <div className="flex items-center gap-2">
                 <svg className="w-5 h-5 fill-white" viewBox="0 0 24 24">
-                  <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,22c-1.31,0-1.72-.8-3.22-.8c-1.49,0-1.95,.78-3.2,.83c-1.33,.05-2.29-1.31-3.13-2.52C4.39,17.29 3.06,12.55 4.34,10.3c.64-1.12,1.79-1.83,3.05-1.85c.95-.02,1.85,.64,2.44,.64c.58,0,1.69-.8,2.83-.68c.48,.02,1.83,.19,2.7,1.47c-.07,.04-1.61,.94-1.59,2.79c.02,2.22,1.93,2.98,1.95,2.99c-.02,.05-.31,1.04-1.02,2.08M15.8,5.43c.69-.83,1.15-2,1.02-3.16c-1,.04-2.22,.67-2.94,1.51c-.64,.74-1.2,1.92-1.05,3.06c1.12,.09,2.28-.58,2.97-1.41Z"/>
+                  <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,22c-1.31,0-1.72-.8-3.22-.8c-1.49,0-1.95,.78-3.2,.83c-1.33,.05-2.29-1.31-3.13-2.52C4.39,17.29 3.06,12.55 4.34,10.3c.64-1.12,1.79-1.83,3.05-1.85c.95-.02,1.85,.64,2.44,.64c.58,0,1.69-.8,2.83-.68c.48,.02,1.83,.19,2.7,1.47c-.07,.04-1.61,.94-1.59,2.79c.02,2.22,1.93,2.98,1.95,2.99c-.02,.05-.31,1.04-1.02,2.08M15.8,5.43c.69-.83,1.15-2,1.02-3.16c-1,.04-2.22,.67-2.94,1.51c-.64,.74-1.2,1.92-1.05,3.06c1.12,.09,2.28-.58,2.97-1.41Z" />
                 </svg>
                 <div className="leading-none">
                   <span className="text-[9px] block text-neutral-400 font-medium">Download on the</span>
@@ -55,7 +55,7 @@ function Footer() {
             <a href="#" className="block border border-white/20 rounded-md p-2 bg-black hover:bg-neutral-900 transition active:scale-98">
               <div className="flex items-center gap-2">
                 <svg className="w-5 h-5 fill-white" viewBox="0 0 24 24">
-                  <path d="M5,3.14L15.42,13.56L5,24C5,24 5.04,23.37 5.12,22.42V4.74C5.04,3.77 5,3.14 5,3.14M16.83,14.97L19.2,16.34C19.74,16.65 20.1,16.5 20.1,16.5C20.1,16.5 19.34,15.93 18.24,15.38L16.83,14.97M5.84,2.5C6.44,2.33 7.37,2.56 8.32,3.1L16.12,12.85L5.84,2.5M16.12,14.27L7.96,22.44C7.14,22.92 6.36,23.11 5.83,22.92L16.12,14.27Z"/>
+                  <path d="M5,3.14L15.42,13.56L5,24C5,24 5.04,23.37 5.12,22.42V4.74C5.04,3.77 5,3.14 5,3.14M16.83,14.97L19.2,16.34C19.74,16.65 20.1,16.5 20.1,16.5C20.1,16.5 19.34,15.93 18.24,15.38L16.83,14.97M5.84,2.5C6.44,2.33 7.37,2.56 8.32,3.1L16.12,12.85L5.84,2.5M16.12,14.27L7.96,22.44C7.14,22.92 6.36,23.11 5.83,22.92L16.12,14.27Z" />
                 </svg>
                 <div className="leading-none">
                   <span className="text-[9px] block text-neutral-400 font-medium">GET IT ON</span>
@@ -88,7 +88,7 @@ function Footer() {
 
       {/* Bottom Section */}
       <div className="max-w-7xl mx-auto pt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-sm font-medium text-neutral-400">
-        
+
         {/* Localization & Theme Controls */}
         <div className="flex flex-wrap items-center justify-center md:justify-start gap-5">
           <button className="flex items-center gap-1.5 hover:text-white transition">
@@ -119,4 +119,3 @@ function Footer() {
 }
 
 export default Footer;
- 

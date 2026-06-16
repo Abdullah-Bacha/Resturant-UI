@@ -141,6 +141,7 @@ function Logo() {
   const [displayText, setDisplayText] = useState("");
   const [isFinished, setIsFinished] = useState(false);
 
+
   useEffect(() => {
     let index = 0;
     const interval = setInterval(() => {
